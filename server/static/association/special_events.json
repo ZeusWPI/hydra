@@ -229,6 +229,18 @@
       "end": "2025-12-31T23:30:00+02:00",
       "id": 22,
       "development": false
+    },
+    {
+      "name": "Tevredenheidsenquête resto's",
+      "link": "https://ugent.qualtrics.com/jfe/form/SV_6Lipb25vcqmCaBo?bron=hydra",
+      "simple-text": "Hoe tevreden ben jij over de resto's? Vul de korte, anonieme enquête in en maak kans op een cadeaubon Gent, een UGent-sweater of een UGent-thermosbeker.",
+      "image": "https://hydra.ugent.be/img/resto-survey.png",
+      "html": "",
+      "priority": 990,
+      "start": "2026-12-01T08:00:00+02:00",
+      "end": "2026-12-31T23:30:00+02:00",
+      "id": 23,
+      "development": false
     }
   ]
 }
